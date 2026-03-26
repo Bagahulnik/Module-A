@@ -10,66 +10,153 @@
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/home.css">
 </head>
-<header class="main-header">
-    <div class="container header-container">
-        <a href="index.html" class="logo">
-            <img src="media-files/logo.png" alt="Логотип сервиса">
-        </a>
 
-        <nav class="main-nav">
-            <ul class="nav-list">
-                <li><a href="index.html">Home</a></li>
+<body>
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="media-files/logo.png" alt="Логотип сервиса">
+            </a>
 
-                <li class="has-dropdown">
-                    <a href="pages/seller.html">For Seller</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="pages/seller-adv.html">Advantages</a></li>
-                        <li><a href="#">Paid Services</a></li>
-                        <li><a href="#">FAQ</a></li>
-                    </ul>
-                </li>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
 
-                <li class="has-dropdown">
-                    <a href="pages/buyer.html">For Buyer</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#">Advantages</a></li>
-                        <li><a href="#">FAQ</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
+                    <li class="has-dropdown">
+                        <a href="pages/seller.html">For Seller</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="pages/seller-adv.html">Advantages</a></li>
+                            <li><a href="pages/seller-adv.html">Paid Services</a></li>
+                            <li><a href="pages/seller.html#faq">FAQ</a></li>
+                        </ul>
+                    </li>
 
-        <div class="header-actions">
-            <a href="pages/seller.html" class="btn" data-type="publish">Publish</a>
-            <a href="pages/buyer.html" class="btn" data-type="view">View</a>
+                    <li class="has-dropdown">
+                        <a href="pages/buyer.html">For Buyer</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="pages/buyer.html#advantages">Advantages</a></li>
+                            <li><a href="pages/buyer.html#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="pages/seller.html" class="btn" data-type="publish">Publish</a>
+                <a href="pages/buyer.html" class="btn" data-type="view">View</a>
+            </div>
         </div>
-    </div>
-</header>
+    </header>
+    <main>
+        <section class="section-1 hero">
+            <div class="container-hero">
+                <h1>Добро пожаловать на наш сервис коллекционных товаров!</h1>
+                <p>Здесь вы найдете уникальные предметы для своей коллекции и сможете легко продавать свои товары.</p>
+                <div class="hero-buttons">
+                    <a href="pages/seller.html" class="btn" data-type="publish">Опубликовать</a>
+                    <a href="pages/buyer.html" class="btn" data-type="view">Посмотреть</a>
+                </div>
+            </div>
+        </section>
 
-<main>
-</main>
+        <section class="project-info section-padding">
+            <div class="container">
+                <h2 class="section-title">О проекте</h2>
+                <div class="info-content">
+                    <p><strong>Наша цель:</strong> Объединить коллекционеров со всего мира на одной удобной платформе.
+                    </p>
+                    <p><strong>Для кого:</strong> Для фанатов LEGO, гиков, любителей настольных игр и редких артефактов.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-<footer class="main-footer">
-    <div class="container footer-container">
+        <section class="categories section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Популярные категории</h2>
+                <div class="grid-container categories-grid">
+                    <div class="card">
+                        <h3>LEGO</h3>
+                        <p>Редкие и эксклюзивные наборы.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Настольные игры</h3>
+                        <p>Классика и новинки для компаний.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Комиксы</h3>
+                        <p>Первые издания и коллекционные выпуски.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Фигурки</h3>
+                        <p>Funko POP, аниме и детализированные статуэтки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <div class="footer-nav">
-            <h4>Навигация</h4>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="pages/seller.html">For Seller</a></li>
-                <li><a href="pages/buyer.html">For Buyer</a></li>
-                <li><a href="pages/contacts.html">Contacts</a></li>
-                <li><a href="pages/policy.html">Privacy Policy</a></li>
-            </ul>
+        <section class="features section-padding">
+            <div class="container">
+                <h2 class="section-title">Наши преимущества</h2>
+                <div class="grid-container features-grid">
+                    <div class="feature-item card">
+                        <h3>Удобный интерфейс</h3>
+                        <p>Простой и интуитивно понятный дизайн для легкого использования.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <h3>Безопасные сделки</h3>
+                        <p>Гарантируем безопасность каждой транзакции на нашей платформе.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-block section-padding bg-dark text-white">
+            <div class="container text-center">
+                <h2>Готовы начать свою коллекцию?</h2>
+                <p>Присоединяйтесь к тысячам довольных пользователей прямо сейчас.</p>
+                <a href="pages/buyer.html" class="btn" data-type="publish">Присоединиться</a>
+            </div>
+        </section>
+
+        <section class="testimonials section-padding">
+            <div class="container">
+                <h2 class="section-title">Отзывы пользователей</h2>
+                <div class="grid-container testimonials-grid">
+                    <div class="testimonial card">
+                        <p>"Нашел здесь редкий набор LEGO, который искал 5 лет! Спасибо сервису."</p>
+                        <h4>- Иван Д.</h4>
+                    </div>
+                    <div class="testimonial card">
+                        <p>"Продал свою старую коллекцию комиксов за пару дней. Очень удобно."</p>
+                        <h4>- Анна С.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+
+            <div class="footer-nav">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/seller.html">For Seller</a></li>
+                    <li><a href="pages/buyer.html">For Buyer</a></li>
+                    <li><a href="pages/contacts.html">Contacts</a></li>
+                    <li><a href="pages/policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-info">
+                <p>&copy; 2026 Сервис коллекционных товаров. Все права защищены.</p>
+                <img src="media-files/logo.png" alt="Логотип сервиса" class="footer-logo">
+            </div>
+
         </div>
-
-        <div class="footer-info">
-            <p>&copy; 2026 Сервис коллекционных товаров. Все права защищены.</p>
-            <img src="media-files/logo.png" alt="Логотип сервиса" class="footer-logo">
-        </div>
-
-    </div>
-</footer>
+    </footer>
 </body>
 
 </html>

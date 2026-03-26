@@ -1,0 +1,39 @@
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ ПРОДАВЦА --- */
+
+.seller-story {
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    /* Легкий градиент */
+    border-bottom: 1px solid #eaeaea;
+}
+
+.story-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    padding: 40px;
+    border-top: 4px solid #007bff;
+    /* Акцентная линия сверху карточки */
+}
+
+/* Стилизация заголовков внутри текстовых файлов */
+.story-content h2,
+.faq-content h3 {
+    color: #2c3e50;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.faq-content {
+    padding: 30px 40px;
+    background-color: #ffffff;
+}
+
+.faq-content p {
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #ccc;
+    margin-bottom: 15px;
+}
+
+.faq-content p:last-child {
+    border-bottom: none;
+}

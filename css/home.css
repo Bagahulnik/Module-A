@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section-1 {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.container-hero {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container-hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.section-1 .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #007bff;
+    margin: 20px 10px;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}

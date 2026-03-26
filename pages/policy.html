@@ -5,10 +5,96 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../css/global.css">
 </head>
 
 <body>
 
-</body>
+    <body>
+        <header class="main-header">
+            <div class="container header-container">
+                <a href="../index.html" class="logo">
+                    <img src="../media-files/logo.png" alt="Логотип сервиса">
+                </a>
+
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Home</a></li>
+
+                        <li class="has-dropdown">
+                            <a href="../pages/seller.html">For Seller</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../pages/seller-adv.html">Advantages</a></li>
+                                <li><a href="#">Paid Services</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="../pages/buyer.html">For Buyer</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">Advantages</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="../pages/seller.html" class="btn" data-type="publish">Publish</a>
+                    <a href="../pages/buyer.html" class="btn" data-type="view">View</a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="policy-section section-padding">
+                <div class="container">
+                    <div class="policy-content card" style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                        <h1 class="section-title" style="margin-bottom: 30px;">Политика конфиденциальности</h1>
+
+                        <h2 style="margin-top: 20px; margin-bottom: 10px;">1. Общие положения</h2>
+                        <p style="margin-bottom: 15px;">Настоящая политика конфиденциальности устанавливает порядок
+                            получения, хранения, обработки и использования персональных данных пользователей.</p>
+
+                        <h2 style="margin-top: 20px; margin-bottom: 10px;">2. Какие данные мы собираем</h2>
+                        <p style="margin-bottom: 10px;">При регистрации и использовании сервиса мы можем запрашивать
+                            следующие данные:</p>
+                        <ul style="margin-left: 20px; margin-bottom: 15px; list-style-type: disc;">
+                            <li>Имя и фамилия;</li>
+                            <li>Адрес электронной почты;</li>
+                            <li>Номер телефона;</li>
+                            <li>Адрес для доставки коллекционных товаров.</li>
+                        </ul>
+
+                        <h2 style="margin-top: 20px; margin-bottom: 10px;">3. Использование файлов Cookie</h2>
+                        <p style="margin-bottom: 15px;">Наш сайт использует файлы cookie для улучшения пользовательского
+                            опыта и аналитики.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container footer-container">
+
+                <div class="footer-nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../pages/seller.html">For Seller</a></li>
+                        <li><a href="../pages/buyer.html">For Buyer</a></li>
+                        <li><a href="../pages/contacts.html">Contacts</a></li>
+                        <li><a href="../pages/policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-info">
+                    <p>&copy; 2026 Сервис коллекционных товаров. Все права защищены.</p>
+                    <img src="../media-files/logo.png" alt="Логотип сервиса" class="footer-logo">
+                </div>
+
+            </div>
+        </footer>
+    </body>
 
 </html>

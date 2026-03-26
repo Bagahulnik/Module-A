@@ -6,11 +6,114 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
+    <link rel="stylesheet" href="../css/global.css">
+
 
 </head>
 
 <body>
 
-</body>
+    <body>
+        <header class="main-header">
+            <div class="container header-container">
+                <a href="../index.html" class="logo">
+                    <img src="../media-files/logo.png" alt="Логотип сервиса">
+                </a>
+
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html">Home</a></li>
+
+                        <li class="has-dropdown">
+                            <a href="../pages/seller.html">For Seller</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../pages/seller-adv.html">Advantages</a></li>
+                                <li><a href="#">Paid Services</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="../pages/buyer.html">For Buyer</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">Advantages</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="../pages/seller.html" class="btn" data-type="publish">Publish</a>
+                    <a href="../pages/buyer.html" class="btn" data-type="view">View</a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="seller-story section-padding">
+                <div class="container">
+                    <h1 class="section-title">Как продать свои коллекции легко и быстро</h1>
+                    <div class="story-content card" style="max-width: 800px; margin: 0 auto;">
+                        <p>Здесь должен быть ваш увлекательный текст о том, как легко разместить объявление. Выделите
+                            важные шаги жирным шрифтом с помощью тега &lt;strong&gt; или сделайте маркированный список
+                            через &lt;ul&gt; и &lt;li&gt;.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seller-advantages section-padding bg-light">
+                <div class="container">
+                    <h2 class="section-title">Почему продавать у нас — это выгодно</h2>
+                    <div class="grid-container features-grid">
+                        <div class="feature-item card">
+                            <h3>Быстрая продажа</h3>
+                            <p>Огромная аудитория коллекционеров ежедневно ищет редкие вещи на нашей платформе.</p>
+                        </div>
+                        <div class="feature-item card">
+                            <h3>Низкая комиссия</h3>
+                            <p>Мы предлагаем одни из самых выгодных условий на рынке для наших продавцов.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seller-faq section-padding">
+                <div class="container">
+                    <h2 class="section-title">Часто задаваемые вопросы</h2>
+                    <div class="faq-content card" style="max-width: 800px; margin: 0 auto;">
+                        <h3 style="margin-bottom: 10px; color: #007bff;">Как мне получить оплату?</h3>
+                        <p style="margin-bottom: 20px;">Оплата поступает на ваш внутренний счет сразу после
+                            подтверждения получения товара покупателем.</p>
+
+                        <h3 style="margin-bottom: 10px; color: #007bff;">Кто оплачивает доставку?</h3>
+                        <p>По умолчанию доставку оплачивает покупатель, но вы можете изменить это в настройках
+                            объявления.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container footer-container">
+
+                <div class="footer-nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../pages/seller.html">For Seller</a></li>
+                        <li><a href="../pages/buyer.html">For Buyer</a></li>
+                        <li><a href="../pages/contacts.html">Contacts</a></li>
+                        <li><a href="../pages/policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-info">
+                    <p>&copy; 2026 Сервис коллекционных товаров. Все права защищены.</p>
+                    <img src="../media-files/logo.png" alt="Логотип сервиса" class="footer-logo">
+                </div>
+
+            </div>
+        </footer>
+    </body>
 
 </html>

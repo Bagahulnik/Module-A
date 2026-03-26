@@ -1,0 +1,37 @@
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ ПОКУПАТЕЛЯ --- */
+
+.buyer-story {
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    /* Приятный синий градиент */
+    color: #fff;
+}
+
+.buyer-story .section-title {
+    color: #fff;
+    /* Делаем заголовок белым на синем фоне */
+}
+
+.buyer-story .story-content {
+    color: #333;
+    /* Текст в карточке остается темным */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.buyer-advantages .feature-item {
+    border-left: 4px solid #8ec5fc;
+    /* Цветной акцент сбоку карточки */
+    transition: transform 0.3s ease;
+}
+
+.buyer-advantages .feature-item:hover {
+    transform: translateY(-5px);
+    /* Анимация при наведении */
+}
+
+/* Стили для FAQ покупателя аналогичны продавцу, но с другими акцентами */
+.buyer-faq .faq-content {
+    padding: 30px;
+    border-top: 4px solid #8ec5fc;
+}
