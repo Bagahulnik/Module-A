@@ -55,36 +55,40 @@
                         <div class="contacts-info">
                             <div class="info-block card">
                                 <h3>Контактная информация</h3>
-                                <p><strong>Email:</strong> support@collections.com</p>
-                                <p><strong>Часы работы:</strong> Пн-Пт: 10:00 - 19:00</p>
-                                <div class="social-links">
-                                    <a href="#">ВКонтакте</a> | <a href="#">Telegram</a>
+                                <p><strong>Email:</strong> support@example.com</p>
+                                <p><strong>Часы работы:</strong> Пн–Пт, с 9:00 до 18:00 (по местному времени)</p>
+                                <div class="social-links" style="margin-top: 15px;">
+                                    <p><a href="https://instagram.com/example" target="_blank">Instagram</a></p>
+                                    <p><a href="https://facebook.com/example" target="_blank">Facebook</a></p>
+                                    <p><a href="https://t.me/example" target="_blank">Telegram</a></p>
+                                    <p><a href="https://x.com/example" target="_blank">X (Twitter)</a></p>
                                 </div>
                             </div>
-
-                            <form class="contact-form card" action="#" method="POST">
-                                <h3>Форма обратной связи</h3>
-                                <div class="form-group">
-                                    <label for="name">Имя</label>
-                                    <input type="text" id="name" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="email">Email</label>
-                                    <input type="email" id="email" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="message">Сообщение</label>
-                                    <textarea id="message" rows="4" required></textarea>
-                                </div>
-                                <button type="submit" class="btn" data-type="publish">Отправить</button>
-                            </form>
                         </div>
 
-                        <div class="contacts-map">
-                            <img src="../media-files/map.png" alt="Карта с нашим местоположением"
-                                style="width: 100%; border-radius: 8px;">
-                        </div>
+                        <form class="contact-form card" action="#" method="POST">
+                            <h3>Форма обратной связи</h3>
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea id="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn" data-type="publish">Отправить</button>
+                        </form>
                     </div>
+
+                    <div class="contacts-map">
+                        <img src="../media-files/map.png" alt="Карта с нашим местоположением"
+                            style="width: 100%; border-radius: 8px;">
+                    </div>
+                </div>
                 </div>
             </section>
         </main>

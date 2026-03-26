@@ -45,7 +45,66 @@
         </div>
     </header>
     <main>
+        <section class="calculator-section section-padding">
+            <div class="container">
+                <h1 class="section-title">Прайс-лист на продвижение</h1>
+                <p style="text-align: center; margin-bottom: 30px;">Рассчитайте стоимость пакета "Премиум" (включает все
+                    функции). Выберите срок действия.</p>
 
+                <div class="calculator-box card" style="max-width: 500px; margin: 0 auto; text-align: center;">
+                    <div class="calc-row" style="margin-bottom: 25px;">
+                        <label for="days-range" style="font-weight: bold; display: block; margin-bottom: 10px;">
+                            Количество дней: <span id="days-output" style="color: #007bff; font-size: 1.2rem;">1</span>
+                        </label>
+                        <input type="range" id="days-range" min="0" max="3" step="1" value="0"
+                            style="width: 100%; cursor: pointer;">
+                    </div>
+
+                    <div class="calc-result" style="padding-top: 20px; border-top: 1px solid #eaeaea;">
+                        <h2 style="color: #2c3e50;">Итого: <span id="total-price" style="color: #27ae60;">$1.29</span>
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Преимущества платных услуг</h2>
+                <div class="grid-container features-grid">
+                    <div class="feature-item card">
+                        <h3>Больше просмотров</h3>
+                        <p>Ваши объявления получают приоритетное размещение.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <h3>Выделение среди конкурентов</h3>
+                        <p>Цветовая подсветка и закрепление привлекают внимание.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <h3>Повышение доверия</h3>
+                        <p>Часто просматриваемые объявления воспринимаются как более надёжные.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <h3>Рост продаж</h3>
+                        <p>Продавцы, использующие платные функции, в среднем получают в 3 раза больше откликов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq section-padding">
+            <div class="container">
+                <h2 class="section-title">Вопросы о прайс-листе</h2>
+                <div class="faq-content card" style="max-width: 800px; margin: 0 auto;">
+                    <h3>Зачем мне нужен прайс-лист продавца?</h3>
+                    <p>Он помогает сразу показать покупателям, что именно вы предлагаете и по каким ценам.</p>
+                    <h3>А безопасно ли указывать цены публично?</h3>
+                    <p>Это стандартная практика. Главное — честно указывать реальную стоимость.</p>
+                    <h3>А если покупатель попросит скидку?</h3>
+                    <p>Решать вам. Можно заранее указать, где цена фиксирована, а где возможен торг.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="main-footer">
