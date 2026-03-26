@@ -3,17 +3,22 @@ document.addEventListener("DOMContentLoaded", function () {
     const daysOutput = document.getElementById("days-output");
     const priceOutput = document.getElementById("total-price");
 
-    // Массивы с данными из ТЗ (1, 2, 10, 30 дней и цены пакета Премиум)
+    if (!rangeInput || !daysOutput || !priceOutput) {
+        console.error("Calculator elements not found");
+        return;
+    }
+
     const availableDays = [1, 2, 10, 30];
     const premiumPrices = [1.29, 2.49, 7.99, 18.99];
 
     function updateCalculator() {
-        const sliderValue = rangeInput.value; // Получаем значение от 0 до 3
+        const index = parseInt(rangeInput.value, 10);
 
-        daysOutput.textContent = availableDays[sliderValue];
-        priceOutput.textContent = "$" + premiumPrices[sliderValue];
+        daysOutput.textContent = availableDays[index];
+        priceOutput.textContent = "$" + premiumPrices[index].toFixed(2);
     }
 
     rangeInput.addEventListener("input", updateCalculator);
-    updateCalculator(); // Запускаем один раз при загрузке
+
+    updateCalculator();
 });
